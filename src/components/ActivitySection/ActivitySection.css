@@ -1,0 +1,56 @@
+.sectionTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 20px;
+}
+
+.activitySection {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.activityLog {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.emptyLog {
+  text-align: center;
+  color: #a0aec0;
+  font-style: italic;
+  padding: 40px;
+}
+
+.activityItemOccupation {
+  background: #fff5f5;
+  border-left-color: #e53e3e;
+}
+
+.activityItemFree {
+  background: #f0fff4;
+  border-left-color: #38a169;
+}
+
+.activityItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border-left: 4px solid transparent;
+}
+
+.activityMessage {
+  font-size: 0.9rem;
+  color: #2d3748;
+  font-weight: 500;
+}
+
+.activityTime {
+  font-size: 0.8rem;
+  color: #718096;
+}

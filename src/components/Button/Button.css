@@ -1,0 +1,54 @@
+.btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btnFree {
+  background: #e53e3e;
+  color: white;
+}
+.btnFree:hover {
+  background: #c53030;
+}
+
+.btnCancel {
+  background: #a0aec0;
+  color: white;
+}
+
+.btnCancel:hover {
+  background: #718096;
+}
+
+.btnConfirm {
+  background: #38a169;
+  color: white;
+}
+
+.btnConfirm:hover {
+  background: #2f855a;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btnOccupy {
+  background: #3182ce;
+  color: white;
+}
+
+.btnOccupy:hover {
+  background: #2c5282;
+}
